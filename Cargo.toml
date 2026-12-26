@@ -1,0 +1,12 @@
+[package]
+name = "korekudb-core"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+description = "An independent database engine written in Rust"
+
+[lib]
+name = "korekudb_core"
+path = "src/lib.rs"
+
+[dependencies]
